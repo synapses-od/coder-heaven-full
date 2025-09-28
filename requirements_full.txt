@@ -1,0 +1,6 @@
+gradio>=4.24.0
+pefile
+pyelftools
+capstone
+dashscope
+google-generativeai
